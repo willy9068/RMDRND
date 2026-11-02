@@ -1,0 +1,138 @@
+{
+ "tex_run_top": {
+  "attempts": [
+   {
+    "checkpoint": "flux1-schnell-fp8.safetensors",
+    "seed": 9100,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "size": "1536x384",
+    "count": 4,
+    "tag": "a",
+    "prompt": "STYLE: 2D casual mobile game UI asset, flat cartoon style, clean saturated flat colors with very soft cel shading, thick uniform near-black outlines, rounded corners, simple bold chunky shapes readable at very small size, orthographic flat side view. a long horizontal strip of flat cartoon ground surface seen from slightly above, smooth warm tan orange dirt path filling the whole strip, a thin bright lime green grass border along the top edge only, a thick near-black outline along the top edge, very simple, almost flat color with subtle soft shading, seamless horizontally tileable texture, fills the entire image edge to edge"
+   },
+   {
+    "checkpoint": "flux1-schnell-fp8.safetensors",
+    "seed": 9100,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "size": "1536x384",
+    "count": 4,
+    "tag": "b",
+    "prompt": "STYLE: 2D casual mobile game UI asset, flat cartoon style, clean saturated flat colors with very soft cel shading, thick uniform near-black outlines, rounded corners, simple bold chunky shapes readable at very small size, orthographic flat side view. flat vector color field filling the entire frame edge to edge, wide horizontal bands only: the top quarter is a solid bright lime green band, below it a thick straight near-black line, and the rest below the line is a perfectly smooth solid warm tan orange fill, no objects, no margins, no tufts, no dots, perfectly flat"
+   }
+  ]
+ },
+ "tex_front": {
+  "attempts": [
+   {
+    "checkpoint": "flux1-schnell-fp8.safetensors",
+    "seed": 9100,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "size": "1536x384",
+    "count": 4,
+    "tag": "a",
+    "prompt": "STYLE: 2D casual mobile game UI asset, flat cartoon style, clean saturated flat colors with very soft cel shading, thick uniform near-black outlines, rounded corners, simple bold chunky shapes readable at very small size, orthographic flat side view. a long horizontal strip of the front side of a flat cartoon earth block, solid darker orange-brown clay color filling the whole strip, a thin bright lime green band along the bottom edge, a thick near-black outline along the bottom edge, no texture details, very simple flat color, seamless horizontally tileable texture, fills the entire image edge to edge"
+   },
+   {
+    "checkpoint": "flux1-schnell-fp8.safetensors",
+    "seed": 9100,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "size": "1536x384",
+    "count": 4,
+    "tag": "b",
+    "prompt": "STYLE: 2D casual mobile game UI asset, flat cartoon style, clean saturated flat colors with very soft cel shading, thick uniform near-black outlines, rounded corners, simple bold chunky shapes readable at very small size, orthographic flat side view. flat vector color field filling the entire frame edge to edge, wide horizontal bands only: the upper part is a perfectly smooth solid darker orange-brown fill, at the bottom a thin bright lime green band and under it a thick straight near-black line along the very bottom edge, no objects, no margins, no cracks, no dots, perfectly flat"
+   }
+  ]
+ },
+ "tex_swim_top": {
+  "attempts": [
+   {
+    "checkpoint": "flux1-schnell-fp8.safetensors",
+    "seed": 9100,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "size": "1536x384",
+    "count": 4,
+    "tag": "b",
+    "prompt": "STYLE: 2D casual mobile game UI asset, flat cartoon style, clean saturated flat colors with very soft cel shading, thick uniform near-black outlines, rounded corners, simple bold chunky shapes readable at very small size, orthographic flat side view. flat vector color field filling the entire frame edge to edge, a thick straight near-black line along the top edge, below it a smooth solid bright saturated blue fill with three evenly spaced rows of thick white wavy lines running horizontally, no objects, no margins, perfectly flat"
+   }
+  ]
+ },
+ "tex_column": {
+  "attempts": [
+   {
+    "checkpoint": "flux1-schnell-fp8.safetensors",
+    "seed": 9100,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "size": "384x1536",
+    "count": 4,
+    "tag": "b",
+    "prompt": "STYLE: 2D casual mobile game UI asset, flat cartoon style, clean saturated flat colors with very soft cel shading, thick uniform near-black outlines, rounded corners, simple bold chunky shapes readable at very small size, orthographic flat side view. flat vector color field filling the entire frame edge to edge, vertical bands only: a thick straight near-black line along the far left edge and another along the far right edge, between them a perfectly smooth solid darker orange-brown fill, no objects, no margins, no cracks, no dots, perfectly flat"
+   }
+  ]
+ },
+ "cap": {
+  "attempts": [
+   {
+    "checkpoint": "flux1-schnell-fp8.safetensors",
+    "seed": 9100,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "size": "1024x1024",
+    "count": 4,
+    "tag": "a",
+    "prompt": "STYLE: 2D casual mobile game UI asset, flat cartoon style, clean saturated flat colors with very soft cel shading, thick uniform near-black outlines, rounded corners, simple bold chunky shapes readable at very small size, orthographic flat side view. a single short flat cartoon block cap piece, the top surface of a pillar seen from slightly above, warm tan orange top with a thin bright lime green rim, thick near-black outline, rounded corners, small and simple, on a plain white background, isolated, centered"
+   }
+  ]
+ },
+ "tex_pool_edge": {
+  "attempts": [
+   {
+    "checkpoint": "flux1-schnell-fp8.safetensors",
+    "seed": 9100,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "size": "1024x1024",
+    "count": 4,
+    "tag": "a",
+    "prompt": "STYLE: 2D casual mobile game UI asset, flat cartoon style, clean saturated flat colors with very soft cel shading, thick uniform near-black outlines, rounded corners, simple bold chunky shapes readable at very small size, orthographic flat side view. a single vertical edge piece of a flat cartoon pool, where warm tan orange ground meets bright saturated blue water, a short warm tan orange rim on the left and water on the right, thick near-black outline, simple and flat, on a plain white background, isolated, centered"
+   }
+  ]
+ },
+ "checker": {
+  "attempts": [
+   {
+    "checkpoint": "flux1-schnell-fp8.safetensors",
+    "seed": 9100,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "size": "1024x1024",
+    "count": 4,
+    "tag": "a",
+    "prompt": "STYLE: 2D casual mobile game UI asset, flat cartoon style, clean saturated flat colors with very soft cel shading, thick uniform near-black outlines, rounded corners, simple bold chunky shapes readable at very small size, orthographic flat side view. a narrow vertical racing finish line strip, black and white checkered pattern in two columns and six rows, thick near-black outline, rounded corners, flat, on a plain white background, isolated, centered"
+   }
+  ]
+ }
+}

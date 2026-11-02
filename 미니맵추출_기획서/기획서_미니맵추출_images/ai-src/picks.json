@@ -1,0 +1,5 @@
+{"tex_run_top_Common": "average colour of tex_run_top_b1 (tan) + tex_front_b1 (lime), code-drawn bands/outline",
+ "tex_front_Common": "average colour of tex_front_b3 (brown), code-drawn shadow band/outline",
+ "tex_swim_top_Common": "tex_swim_top_b2 (blue water + white waves), crop with best wrap match, code outline",
+ "tex_column_Common": "flat colour from tex_front_b3, code-drawn highlight/outlines",
+ "cap_Common / tex_pool_edge_Common / checker": "drawn by code (AI candidates cap_a*, tex_pool_edge_a*, checker_a* had perspective boxes / blobs)"}

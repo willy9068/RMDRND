@@ -1,0 +1,7 @@
+# 대용량 레퍼런스 영상 (로컬 보관)
+*.mp4
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
